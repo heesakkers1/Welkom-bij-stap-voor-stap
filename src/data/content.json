@@ -509,7 +509,8 @@
                 {
                   "naam": "Jaap Reckers",
                   "functie": "Mede-eigenaar & Leidinggevende",
-                  "tekst": ""
+                  "tekst": "",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Anne Stottelaar",
@@ -546,7 +547,8 @@
                 {
                   "naam": "Myranda",
                   "functie": "Coördinator Dagbesteding",
-                  "tekst": ""
+                  "tekst": "",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Dante",
@@ -561,14 +563,16 @@
                   "functie": "Handige Bert",
                   "src": "/fotos/boer-bert.webp",
                   "alt": "Boer Bert lacht naar de camera",
-                  "tekst": "Mijn naam is Bert. Vader van Anne en schoonvader van Jaap. Woon samen met mijn vrouw Lisette in de \" aanleunwoning \" die aan de boerderij vast zit. Ben al met pensioen en zorg op de boerderij voor het technisch gedeelte. Hobby's zijn motorrijden, vissen, klussen en met de caravan op vakantie. Ik wordt heel blij van opgeruimde spullen. \nJe kunt me altijd vragen als er iets gemaakt of gedaan moet worden. \n\nMijn guilty pleasure is snoep! Een zak drop in de auto of in de kast ligt daar niet lang!"
+                  "tekst": "Mijn naam is Bert. Vader van Anne en schoonvader van Jaap. Woon samen met mijn vrouw Lisette in de \" aanleunwoning \" die aan de boerderij vast zit. Ben al met pensioen en zorg op de boerderij voor het technisch gedeelte. Hobby's zijn motorrijden, vissen, klussen en met de caravan op vakantie. Ik wordt heel blij van opgeruimde spullen. \nJe kunt me altijd vragen als er iets gemaakt of gedaan moet worden. \n\nMijn guilty pleasure is snoep! Een zak drop in de auto of in de kast ligt daar niet lang!",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Caitlin",
                   "functie": "Persoonlijk Begeleider (db & ib)",
                   "src": "/fotos/caitlin.webp",
                   "alt": "Caitlin lacht naast een donker paard",
-                  "tekst": ""
+                  "tekst": "",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Eef Meurs",
@@ -583,7 +587,8 @@
                   "functie": "Persoonlijk Begeleider (db & ib)",
                   "src": "/fotos/emily.webp",
                   "alt": "Emily lacht naast een pony",
-                  "tekst": ""
+                  "tekst": "",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Joost van Gorkum",
@@ -614,42 +619,48 @@
                   "functie": "Persoonlijk Begeleider (ib)",
                   "src": "/fotos/stephan.webp",
                   "alt": "Stephan lacht met bokshandschoenen aan",
-                  "tekst": ""
+                  "tekst": "",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Vivian",
                   "functie": "Persoonlijk Begeleider (ib)",
                   "src": "/fotos/vivian.webp",
                   "alt": "Vivian lacht naast een blond paard",
-                  "tekst": ""
+                  "tekst": "",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Karin",
                   "functie": "Vrijwilliger",
                   "src": "/fotos/karin.webp",
                   "alt": "Karin lacht naast een blond paard",
-                  "tekst": ""
+                  "tekst": "",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Sandra",
                   "functie": "Vrijwilliger",
                   "src": "/fotos/sandra.webp",
                   "alt": "Sandra lacht met een geitje in haar armen",
-                  "tekst": ""
+                  "tekst": "",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Kris",
                   "functie": "Stagiaire",
                   "src": "/fotos/kris.webp",
                   "alt": "Kris lacht naast een blond paard",
-                  "tekst": ""
+                  "tekst": "",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Nathalie",
                   "functie": "Stagiaire",
                   "src": "/fotos/nathalie.webp",
                   "alt": "Nathalie lacht naast een bruin paard",
-                  "tekst": ""
+                  "tekst": "",
+                  "afsluiting": ""
                 }
               ]
             }
