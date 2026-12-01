@@ -375,10 +375,12 @@ function Fields({ value, path, label, onChange, onRemove, onAdd, onMove, removeS
 
   if (value && typeof value === 'object') {
     const keys = Object.keys(value).filter((key) => !HIDDEN_FIELDS.has(key))
+    // Elke kennismakingskaart (naam + tekst) krijgt altijd een vak voor de afsluitende zin.
+    if ('naam' in value && 'tekst' in value && !('afsluiting' in value)) keys.push('afsluiting')
     const fields = keys.map((key) => (
       <Fields
         key={key}
-        value={value[key]}
+        value={value[key] ?? ''}
         path={[...path, key]}
         label={fieldName(key)}
         onChange={onChange}
