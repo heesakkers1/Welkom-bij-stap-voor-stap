@@ -498,19 +498,12 @@
               "type": "colleagueCards",
               "items": [
                 {
-                  "naam": "Bente Kuipers",
-                  "functie": "Mede-eigenaresse & Leidinggevende",
-                  "werkzaamSinds": "Werkzaam sinds 2020",
-                  "src": "/fotos/bente-kuipers.webp",
-                  "alt": "Bente Kuipers lacht met een cavia in haar armen",
-                  "tekst": "Mijn naam is Bente en ik werk als leidinggevende bij Zorgboerderij Stap voor Stap. Ik woon in Boxtel en in mijn vrije tijd houd ik van reizen, paardrijden en tennis. In mijn werk krijg ik energie van ‘het helpen van mensen’ en je kunt mij benaderen bij allerlei problemen!\n\nCollega’s omschrijven mij als gezellig, chaotisch en benaderbaar. Mijn guilty pleasure is chocola en je maakt mij blij met een goed gesprek of een lekker bakkie koffie in het zonnetje!",
-                  "afsluiting": "Ik hoop je snel te zien op de zorgboerderij en het lijkt me leuk om je te leren kennen! Veel liefs, Bente"
-                },
-                {
-                  "naam": "Jaap Reckers",
-                  "functie": "Mede-eigenaar & Manager",
-                  "tekst": "Mijn naam is Jaap en ik werk als manager bij zorgboerderij stap voor stap.\nIk woon op de locatie van de zorgboerderij en in mijn vrije tijd houd ik van sporten en leuke dingen doen met het gezin.\nIn mijn werk krijg ik energie van dingen oplossen of een lekkere bak koffie, en je kunt mij benaderen voor alles wat met financiën te maken heeft .\nCollega’s omschrijven mij als vriendelijk, rustig, frits (van finance) en de partner van (Anne S).\n\n",
-                  "afsluiting": "Mijn guilty pleasure zijn oliebollen en je maakt mij blij met een refill (koffie) op kantoor. "
+                  "naam": "Anne H",
+                  "functie": "Coördinator Organisatie & Processen",
+                  "src": "/fotos/anne-gebarentaal.webp",
+                  "alt": "Anne H lacht naast een bruin paard",
+                  "tekst": "Mijn naam is Anne Heesakkers en ik werk als Individueel Begeleider (het liefst met bemoeienis van een paard) en Coördinator van boerderijchaos en structuur. Daarnaast werk ik 1 dag in de week als Gebarentaaldocent als zzp'er. \nIk woon in Nijnsel, aan de andere kant van het bos. Lekker makkelijk! Mijn optimale genietmomentjes zitten in het maken van een fijne buitenrit met m’n paard en in de tuin rommelen met mijn man, 2 kinderen en hond. Een borrelavond met m’n vriendinnen, sla ik ook niet zomaar af!\n\nIn mijn werk krijg ik energie van mensen zien groeien, zien genieten en van verbinding maken. Je kunt mij benaderen voor het vragen of maken van een gebaar, coaching met paarden, meedenken over processen, planningen en digitale oplossingen.\n\nCollega’s omschrijven mij als betrokken, enthousiast en vooral heel erg blauw. Vraag me niet om spontaan een beslissing te nemen zonder eerst alle opties, scenario’s, risico’s en een Excel-overzicht te bekijken. 😉 \nMijn hoofd heeft vaak meer tabbladen open staan dan mijn computer, maar gelukkig blijft er tussen alle lijstjes, planningen en schema's ook nog genoeg ruimte over voor gezelligheid.",
+                  "afsluiting": "Mijn guilty pleasure is het maken van lijstjes voor dingen die eigenlijk geen lijstje nodig hebben. Je maakt mij blij met een goede kop cappuccino met chocola of een goed gesprek (combi mag ook)."
                 },
                 {
                   "naam": "Anne Stottelaar",
@@ -521,42 +514,13 @@
                   "afsluiting": "Mijn guilty pleasure is lekker series kijken met een kop thee op de bank, maar ook een uurtje heerlijk trainen in de sportschool vind ik echt heerlijk. Je maakt mij blij met koffie, chocolade en lekker dansjes doen op een gezellig feestje. "
                 },
                 {
-                  "naam": "Sanne",
-                  "functie": "Coördinator Planning & Ontwikkeling",
-                  "src": "/fotos/sanne.webp",
-                  "alt": "Sanne lacht met haar hond in haar armen",
-                  "tekst": "Mijn naam is Sanne en ik werk als jeugdzorgmedewerker, hondencoach en Coördinator Planning & Ontwikkeling bij Zorgboerderij Stap voor Stap. Ik woon in Luykgestel en in mijn vrije tijd houd ik van fotograferen, (moes)tuinieren en lekker veel aandacht geven aan mijn hondjes. In mijn werk krijg ik energie van het vertrouwen dat ontstaat tussen mij en de deelnemer(s). Dat er vanuit vertrouwen stappen gezet kunnen worden, dat geeft mij motivatie en betekenis in mijn werk. Je kunt mij benaderen voor vragen met betrekking tot stagiaires, vakantieaanvragen en rooster/vakantieplanning. En daarnaast sta ik altijd open voor een goed gesprek/advies.\n\nCollega’s omschrijven mij als vertrouwd, betrokken en oprecht.",
-                  "afsluiting": "Mijn guilty pleasure is meezingen met foute muziek en je maakt mij blij met positieve energie en het zonnetje op mijn gezicht na een koude winter."
-                },
-                {
-                  "naam": "Elske van der Rijt",
-                  "functie": "Coördinator Dierenwelzijn & Veiligheid",
-                  "src": "/fotos/elske-van-der-rijt.webp",
-                  "alt": "Elske van der Rijt lacht naast een blond paard",
-                  "tekst": "Mijn naam is Elske van der Rijt en ik werk als Persoonlijk Begeleider en Coördinator Dierenwelzijn & Veiligheid bij zorgboerderij Stap voor Stap. Ik woon in Nijnsel en in mijn vrije tijd houd ik van lekker eropuit gaan met mijn gezin, paardrijden en Tennis. In mijn werk krijg ik energie van een goed gesprek en een lach op een gezicht en je kunt mij benaderen voor een coaching met het paard, of een fijn ritje op de Menkar.\n\nCollega’s omschrijven mij als betrouwbaar, rustig en een aanpakker.",
-                  "afsluiting": "Mijn guilty pleasure is chocolade en je maakt mij blij met de zon op mijn gezicht!"
-                },
-                {
-                  "naam": "Anne H",
-                  "functie": "Coördinator Organisatie & Processen",
-                  "src": "/fotos/anne-gebarentaal.webp",
-                  "alt": "Anne H lacht naast een bruin paard",
-                  "tekst": "Mijn naam is Anne Heesakkers en ik werk als Individueel Begeleider (het liefst met bemoeienis van een paard) en Coördinator van boerderijchaos en structuur. Daarnaast werk ik 1 dag in de week als Gebarentaaldocent als zzp'er. \nIk woon in Nijnsel, aan de andere kant van het bos. Lekker makkelijk! Mijn optimale genietmomentjes zitten in het maken van een fijne buitenrit met m’n paard en in de tuin rommelen met mijn man, 2 kinderen en hond. Een borrelavond met m’n vriendinnen, sla ik ook niet zomaar af!\n\nIn mijn werk krijg ik energie van mensen zien groeien, zien genieten en van verbinding maken. Je kunt mij benaderen voor het vragen of maken van een gebaar, coaching met paarden, meedenken over processen, planningen en digitale oplossingen.\n\nCollega’s omschrijven mij als betrokken, enthousiast en vooral heel erg blauw. Vraag me niet om spontaan een beslissing te nemen zonder eerst alle opties, scenario’s, risico’s en een Excel-overzicht te bekijken. 😉 \nMijn hoofd heeft vaak meer tabbladen open staan dan mijn computer, maar gelukkig blijft er tussen alle lijstjes, planningen en schema's ook nog genoeg ruimte over voor gezelligheid.",
-                  "afsluiting": "Mijn guilty pleasure is het maken van lijstjes voor dingen die eigenlijk geen lijstje nodig hebben. Je maakt mij blij met een goede kop cappuccino met chocola of een goed gesprek (combi mag ook)."
-                },
-                {
-                  "naam": "Myranda",
-                  "functie": "Coördinator Dagbesteding",
-                  "tekst": "",
-                  "afsluiting": ""
-                },
-                {
-                  "naam": "Dante",
-                  "functie": "Kwaliteitsmedewerker",
-                  "src": "/fotos/dante.webp",
-                  "alt": "Dante lacht naast een herdershond",
-                  "tekst": "Mijn naam is Dante en ik werk als kwaliteitsmedewerker bij zorgboerderij Stap voor Stap. Ik woon in Nijmegen en in mijn vrije tijd houd ik vooral van lekker sporten en op vakantie gaan. In mijn werk krijg ik energie van het werken in een klein en gezellig team en je kunt mij benaderen voor vragen over processen en kwaliteit.",
-                  "afsluiting": "Mijn guilty pleasure is zoet/zure snoep en je maakt mij blij met een gezellig gesprek in de pauze of bij de koffie."
+                  "naam": "Bente Kuipers",
+                  "functie": "Mede-eigenaresse & Leidinggevende",
+                  "werkzaamSinds": "Werkzaam sinds 2020",
+                  "src": "/fotos/bente-kuipers.webp",
+                  "alt": "Bente Kuipers lacht met een cavia in haar armen",
+                  "tekst": "Mijn naam is Bente en ik werk als leidinggevende bij Zorgboerderij Stap voor Stap. Ik woon in Boxtel en in mijn vrije tijd houd ik van reizen, paardrijden en tennis. In mijn werk krijg ik energie van ‘het helpen van mensen’ en je kunt mij benaderen bij allerlei problemen!\n\nCollega’s omschrijven mij als gezellig, chaotisch en benaderbaar. Mijn guilty pleasure is chocola en je maakt mij blij met een goed gesprek of een lekker bakkie koffie in het zonnetje!",
+                  "afsluiting": "Ik hoop je snel te zien op de zorgboerderij en het lijkt me leuk om je te leren kennen! Veel liefs, Bente"
                 },
                 {
                   "naam": "Boer Bert",
@@ -575,12 +539,28 @@
                   "afsluiting": ""
                 },
                 {
+                  "naam": "Dante",
+                  "functie": "Kwaliteitsmedewerker",
+                  "src": "/fotos/dante.webp",
+                  "alt": "Dante lacht naast een herdershond",
+                  "tekst": "Mijn naam is Dante en ik werk als kwaliteitsmedewerker bij zorgboerderij Stap voor Stap. Ik woon in Nijmegen en in mijn vrije tijd houd ik vooral van lekker sporten en op vakantie gaan. In mijn werk krijg ik energie van het werken in een klein en gezellig team en je kunt mij benaderen voor vragen over processen en kwaliteit.",
+                  "afsluiting": "Mijn guilty pleasure is zoet/zure snoep en je maakt mij blij met een gezellig gesprek in de pauze of bij de koffie."
+                },
+                {
                   "naam": "Eef Meurs",
                   "functie": "Persoonlijk Begeleider (db & ib)",
                   "src": "/fotos/eef-meurs.webp",
                   "alt": "Eef Meurs lacht naast een witte ezel",
                   "tekst": "Mijn naam is Eef Meurs en ik werk als begeleider dagbesteding en één op één bij Zorgboerderij Stap voor Stap. Ik woon in Eindhoven en in mijn vrije tijd houd ik van samenzijn met familie/vrienden, koffietjes drinken, in de moestuin wroeten en creatief bezig zijn. In mijn werk krijg ik energie van verbinden op verschillende manieren en je kunt mij benaderen voor goede gesprekken en kijken naar mogelijkheden.\n\nCollega’s omschrijven mij als betrokken, creatief en kritisch.",
                   "afsluiting": "Mijn guilty pleasure is Justin Bieber en je maakt mij blij met in de natuur zijn samen met mijn gezin en een goede cappuccino."
+                },
+                {
+                  "naam": "Elske van der Rijt",
+                  "functie": "Coördinator Dierenwelzijn & Veiligheid",
+                  "src": "/fotos/elske-van-der-rijt.webp",
+                  "alt": "Elske van der Rijt lacht naast een blond paard",
+                  "tekst": "Mijn naam is Elske van der Rijt en ik werk als Persoonlijk Begeleider en Coördinator Dierenwelzijn & Veiligheid bij zorgboerderij Stap voor Stap. Ik woon in Nijnsel en in mijn vrije tijd houd ik van lekker eropuit gaan met mijn gezin, paardrijden en Tennis. In mijn werk krijg ik energie van een goed gesprek en een lach op een gezicht en je kunt mij benaderen voor een coaching met het paard, of een fijn ritje op de Menkar.\n\nCollega’s omschrijven mij als betrouwbaar, rustig en een aanpakker.",
+                  "afsluiting": "Mijn guilty pleasure is chocolade en je maakt mij blij met de zon op mijn gezicht!"
                 },
                 {
                   "naam": "Emily",
@@ -591,12 +571,34 @@
                   "afsluiting": ""
                 },
                 {
+                  "naam": "Jaap Reckers",
+                  "functie": "Mede-eigenaar & Manager",
+                  "tekst": "Mijn naam is Jaap en ik werk als manager bij zorgboerderij stap voor stap.\nIk woon op de locatie van de zorgboerderij en in mijn vrije tijd houd ik van sporten en leuke dingen doen met het gezin.\nIn mijn werk krijg ik energie van dingen oplossen of een lekkere bak koffie, en je kunt mij benaderen voor alles wat met financiën te maken heeft .\nCollega’s omschrijven mij als vriendelijk, rustig, frits (van finance) en de partner van (Anne S).\n\n",
+                  "afsluiting": "Mijn guilty pleasure zijn oliebollen en je maakt mij blij met een refill (koffie) op kantoor. "
+                },
+                {
                   "naam": "Joost van Gorkum",
                   "functie": "Persoonlijk Begeleider (db)",
                   "src": "/fotos/joost-van-gorkum.webp",
                   "alt": "Joost van Gorkum lacht naast een pony",
                   "tekst": "Mijn naam is Joost van Gorkum en ik werk als begeleider op de dagbesteding bij zorgboerderij Stap voor Stap. Ik woon in Zijtaart en in mijn vrije tijd houd ik van alles wat te maken heeft met voetbal. In mijn werk krijg ik energie om voor mensen een fijne en zinvolle dag te verzorgen en je kunt mij benaderen voor vragen, een luisterend oor, of als je ergens hulp bij nodig hebt.\n\nCollega’s omschrijven mij als geduldig, sociaal en betrouwbaar. \nWie weet zien we elkaar snel op de zorgboerderij. Ik maak graag kennis met je. ",
                   "afsluiting": "Mijn guilty pleasure is laat naar bed gaan omdat ik nog “één aflevering” kijk en je maakt mij blij met een gezellige avond met familie of vrienden met lekkere hapjes en een biertje."
+                },
+                {
+                  "naam": "Karin",
+                  "functie": "Vrijwilliger",
+                  "src": "/fotos/karin.webp",
+                  "alt": "Karin lacht naast een blond paard",
+                  "tekst": "",
+                  "afsluiting": ""
+                },
+                {
+                  "naam": "Kris",
+                  "functie": "Stagiaire",
+                  "src": "/fotos/kris.webp",
+                  "alt": "Kris lacht naast een blond paard",
+                  "tekst": "",
+                  "afsluiting": ""
                 },
                 {
                   "naam": "Martine",
@@ -607,12 +609,42 @@
                   "afsluiting": "Mijn guilty pleasure is een bakkie pleur! Je maakt mij blij jou te leren kennen op deze geweldige plek waar iedereen zichzelf mag en kan zijn!"
                 },
                 {
+                  "naam": "Myranda",
+                  "functie": "Coördinator Dagbesteding",
+                  "tekst": "",
+                  "afsluiting": ""
+                },
+                {
+                  "naam": "Nathalie",
+                  "functie": "Stagiaire",
+                  "src": "/fotos/nathalie.webp",
+                  "alt": "Nathalie lacht naast een bruin paard",
+                  "tekst": "",
+                  "afsluiting": ""
+                },
+                {
                   "naam": "Pia",
                   "functie": "Individueel begeleider & Paardencoach",
                   "src": "/fotos/pia.webp",
                   "alt": "Pia lacht naast een bruin paard",
                   "tekst": "Mijn naam is Pia en ik werk als individueel begeleider / paardencoach bij Zorgboerderij Stap voor Stap. Ik woon in Rosmalen en in mijn vrije tijd houd ik van paardrijden, borrelen met vrienden en dagjes weg met mijn gezin. In mijn werk krijg ik energie van deelnemers die je stapjes ziet maken richting hun doel en dit ook in hun dagelijkse dag toe kunnen passen. Je kunt mij benaderen voor vragen over werkvormen met paarden/dieren of als je ergens hulp bij nodig hebt, na bijna 6 jaar op de boerderij weet ik ondertussen aardig de weg.\n\nCollega’s omschrijven mij als chaotisch, doordacht en behulpzaam. ",
                   "afsluiting": "Mijn guilty pleasure is chocolade en heel vaak dezelfde series opnieuw kijken. Je maakt mij blij met een grapje tijdens werktijd, oprechte aandacht voor elkaar en chocola."
+                },
+                {
+                  "naam": "Sandra",
+                  "functie": "Vrijwilliger",
+                  "src": "/fotos/sandra.webp",
+                  "alt": "Sandra lacht met een geitje in haar armen",
+                  "tekst": "",
+                  "afsluiting": ""
+                },
+                {
+                  "naam": "Sanne",
+                  "functie": "Coördinator Planning & Ontwikkeling",
+                  "src": "/fotos/sanne.webp",
+                  "alt": "Sanne lacht met haar hond in haar armen",
+                  "tekst": "Mijn naam is Sanne en ik werk als jeugdzorgmedewerker, hondencoach en Coördinator Planning & Ontwikkeling bij Zorgboerderij Stap voor Stap. Ik woon in Luykgestel en in mijn vrije tijd houd ik van fotograferen, (moes)tuinieren en lekker veel aandacht geven aan mijn hondjes. In mijn werk krijg ik energie van het vertrouwen dat ontstaat tussen mij en de deelnemer(s). Dat er vanuit vertrouwen stappen gezet kunnen worden, dat geeft mij motivatie en betekenis in mijn werk. Je kunt mij benaderen voor vragen met betrekking tot stagiaires, vakantieaanvragen en rooster/vakantieplanning. En daarnaast sta ik altijd open voor een goed gesprek/advies.\n\nCollega’s omschrijven mij als vertrouwd, betrokken en oprecht.",
+                  "afsluiting": "Mijn guilty pleasure is meezingen met foute muziek en je maakt mij blij met positieve energie en het zonnetje op mijn gezicht na een koude winter."
                 },
                 {
                   "naam": "Stephan",
@@ -627,38 +659,6 @@
                   "functie": "Persoonlijk Begeleider (ib)",
                   "src": "/fotos/vivian.webp",
                   "alt": "Vivian lacht naast een blond paard",
-                  "tekst": "",
-                  "afsluiting": ""
-                },
-                {
-                  "naam": "Karin",
-                  "functie": "Vrijwilliger",
-                  "src": "/fotos/karin.webp",
-                  "alt": "Karin lacht naast een blond paard",
-                  "tekst": "",
-                  "afsluiting": ""
-                },
-                {
-                  "naam": "Sandra",
-                  "functie": "Vrijwilliger",
-                  "src": "/fotos/sandra.webp",
-                  "alt": "Sandra lacht met een geitje in haar armen",
-                  "tekst": "",
-                  "afsluiting": ""
-                },
-                {
-                  "naam": "Kris",
-                  "functie": "Stagiaire",
-                  "src": "/fotos/kris.webp",
-                  "alt": "Kris lacht naast een blond paard",
-                  "tekst": "",
-                  "afsluiting": ""
-                },
-                {
-                  "naam": "Nathalie",
-                  "functie": "Stagiaire",
-                  "src": "/fotos/nathalie.webp",
-                  "alt": "Nathalie lacht naast een bruin paard",
                   "tekst": "",
                   "afsluiting": ""
                 }
